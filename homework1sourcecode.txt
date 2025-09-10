@@ -1,0 +1,28 @@
+# OHM LAWS (VOLTAGE V, CURRENT I, RESISTANCE R)
+# I use float for floating-point numbers
+# Vladimir Goncharov (CISS-109-01) HOMEWORK 1
+value = input("Whice one do u want to find: V, I, or R) ") # I use value to store answer
+
+# If u wanna find - VOLTAGE V
+if value == "V":
+    I = float(input("Enter the current (I) in amperes: ")) # I asking are for the Current I
+    R = float(input("Enter the resistance (R) in ohms: ")) # I asking are for the Resistance R
+    V = I * R #I use the Ohm's Law
+    print("Voltage V =", V, "volt") #Result
+
+# If u wanna find - CURRENT I
+elif value == "I":
+    V = float(input("Enter the voltage (V) in volts: ")) # I asking are for the VOLTAGE V
+    R = float(input("Enter the resistance (R) in ohms: ")) # I asking are for the RESISTANCE R
+    I = V / R #I use the Ohm's Law
+    print("Current I =", I, "amper") # Result=
+
+# if u wanna find - RESISTANCE R
+elif value == "R":
+    V = float(input("Enter the voltage (V) in volts: ")) # I asking are for the Voltage V
+    I = float(input("Enter the current (I) in amperes: ")) #I asking are for the CURRENT I
+    R = V / I #using Ohms Law
+    print("Resistance R =", R, "ohm") #result
+
+else:
+    print("ERROR!: you need to enter V, I, or R") #Check if you did not enter V, I, or R
